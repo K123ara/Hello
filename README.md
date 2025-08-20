@@ -1,2 +1,2 @@
-# Hello
-This is my first repo
+# Karan Sharma 
+This is my first repository 
